@@ -1,0 +1,1880 @@
+{
+  "center": [
+    41.35,
+    64.55
+  ],
+  "zoom": 6,
+  "defaultUserCoords": [
+    40.752,
+    72.125
+  ],
+  "regions": [
+    {
+      "id": "all",
+      "label": "Butun O'zbekiston"
+    },
+    {
+      "id": "andijon",
+      "label": "Andijon"
+    },
+    {
+      "id": "toshkent",
+      "label": "Toshkent"
+    },
+    {
+      "id": "fargona",
+      "label": "Farg'ona"
+    },
+    {
+      "id": "namangan",
+      "label": "Namangan"
+    },
+    {
+      "id": "samarqand",
+      "label": "Samarqand"
+    },
+    {
+      "id": "buxoro",
+      "label": "Buxoro"
+    },
+    {
+      "id": "qashqadaryo",
+      "label": "Qashqadaryo"
+    },
+    {
+      "id": "surxondaryo",
+      "label": "Surxondaryo"
+    },
+    {
+      "id": "xorazm",
+      "label": "Xorazm"
+    },
+    {
+      "id": "qoraqalpogiston",
+      "label": "Qoraqalpog'iston"
+    },
+    {
+      "id": "jizzax",
+      "label": "Jizzax"
+    },
+    {
+      "id": "navoiy",
+      "label": "Navoiy"
+    },
+    {
+      "id": "sirdaryo",
+      "label": "Sirdaryo"
+    }
+  ],
+  "districts": [
+    {
+      "id": "tm-andijon-sh",
+      "name": "Andijon shahri",
+      "shortName": "Andijon sh.",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.7821,
+      "lon": 72.3442
+    },
+    {
+      "id": "tm-andijon-t",
+      "name": "Andijon tumani",
+      "shortName": "Andijon tum.",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.7525,
+      "lon": 72.3985
+    },
+    {
+      "id": "tm-asaka",
+      "name": "Asaka tumani",
+      "shortName": "Asaka",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.6415,
+      "lon": 72.2385
+    },
+    {
+      "id": "tm-baliqchi",
+      "name": "Baliqchi tumani",
+      "shortName": "Baliqchi",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.8965,
+      "lon": 71.8495
+    },
+    {
+      "id": "tm-boston",
+      "name": "Bo'ston tumani",
+      "shortName": "Bo'ston",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.6845,
+      "lon": 71.9265
+    },
+    {
+      "id": "tm-buloqboshi",
+      "name": "Buloqboshi tumani",
+      "shortName": "Buloqboshi",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.6285,
+      "lon": 72.5015
+    },
+    {
+      "id": "tm-izboskan",
+      "name": "Izboskan tumani",
+      "shortName": "Izboskan",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.9035,
+      "lon": 72.2515
+    },
+    {
+      "id": "tm-jalaquduq",
+      "name": "Jalaquduq tumani",
+      "shortName": "Jalaquduq",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.7185,
+      "lon": 72.6415
+    },
+    {
+      "id": "tm-marhamat",
+      "name": "Marhamat tumani",
+      "shortName": "Marhamat",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.4835,
+      "lon": 72.3145
+    },
+    {
+      "id": "tm-oltinkol",
+      "name": "Oltinko'l tumani",
+      "shortName": "Oltinko'l",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.8015,
+      "lon": 72.1685
+    },
+    {
+      "id": "tm-paxtaobod",
+      "name": "Paxtaobod tumani",
+      "shortName": "Paxtaobod",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.9285,
+      "lon": 72.4965
+    },
+    {
+      "id": "tm-qorgontepa",
+      "name": "Qo'rg'ontepa tumani",
+      "shortName": "Qo'rg'ontepa",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.7285,
+      "lon": 72.7615
+    },
+    {
+      "id": "tm-shahrixon",
+      "name": "Shahrixon tumani",
+      "shortName": "Shahrixon",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.7135,
+      "lon": 72.0575
+    },
+    {
+      "id": "tm-ulugnor",
+      "name": "Ulug'nor tumani",
+      "shortName": "Ulug'nor",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.7685,
+      "lon": 71.6945
+    },
+    {
+      "id": "tm-xojaobod",
+      "name": "Xo'jaobod tumani",
+      "shortName": "Xo'jaobod",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.6685,
+      "lon": 72.5605
+    },
+    {
+      "id": "tm-xonobod",
+      "name": "Xonobod shahri",
+      "shortName": "Xonobod",
+      "region": "andijon",
+      "regionLabel": "Andijon viloyati",
+      "lat": 40.8165,
+      "lon": 72.9765
+    },
+    {
+      "id": "tm-bektemir",
+      "name": "Bektemir tumani",
+      "shortName": "Bektemir",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.2245,
+      "lon": 69.3425
+    },
+    {
+      "id": "tm-chilonzor",
+      "name": "Chilonzor tumani",
+      "shortName": "Chilonzor",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.2765,
+      "lon": 69.2055
+    },
+    {
+      "id": "tm-mirobod",
+      "name": "Mirobod tumani",
+      "shortName": "Mirobod",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.2925,
+      "lon": 69.2825
+    },
+    {
+      "id": "tm-mirzo-ulugbek",
+      "name": "Mirzo Ulug'bek tumani",
+      "shortName": "M. Ulug'bek",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.3345,
+      "lon": 69.3485
+    },
+    {
+      "id": "tm-olmazor",
+      "name": "Olmazor tumani",
+      "shortName": "Olmazor",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.3485,
+      "lon": 69.2225
+    },
+    {
+      "id": "tm-sergeli",
+      "name": "Sergeli tumani",
+      "shortName": "Sergeli",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.2245,
+      "lon": 69.2225
+    },
+    {
+      "id": "tm-shayxontohur",
+      "name": "Shayxontohur tumani",
+      "shortName": "Shayxontohur",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.3245,
+      "lon": 69.2355
+    },
+    {
+      "id": "tm-uchtepa",
+      "name": "Uchtepa tumani",
+      "shortName": "Uchtepa",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.2945,
+      "lon": 69.1765
+    },
+    {
+      "id": "tm-yakkasaroy",
+      "name": "Yakkasaroy tumani",
+      "shortName": "Yakkasaroy",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.2815,
+      "lon": 69.2545
+    },
+    {
+      "id": "tm-yangihayot",
+      "name": "Yangihayot tumani",
+      "shortName": "Yangihayot",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.1965,
+      "lon": 69.2145
+    },
+    {
+      "id": "tm-yashnobod",
+      "name": "Yashnobod tumani",
+      "shortName": "Yashnobod",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.2955,
+      "lon": 69.3415
+    },
+    {
+      "id": "tm-yunusobod",
+      "name": "Yunusobod tumani",
+      "shortName": "Yunusobod",
+      "region": "toshkent",
+      "regionLabel": "Toshkent shahri",
+      "lat": 41.3585,
+      "lon": 69.2885
+    },
+    {
+      "id": "tm-bekobod-t",
+      "name": "Bekobod tumani",
+      "shortName": "Bekobod",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 40.2205,
+      "lon": 69.2695
+    },
+    {
+      "id": "tm-boka",
+      "name": "Bo'ka tumani",
+      "shortName": "Bo'ka",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 40.8115,
+      "lon": 69.1945
+    },
+    {
+      "id": "tm-bostonliq",
+      "name": "Bo'stonliq tumani",
+      "shortName": "Bo'stonliq",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 41.6155,
+      "lon": 69.9485
+    },
+    {
+      "id": "tm-chinoz",
+      "name": "Chinoz tumani",
+      "shortName": "Chinoz",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 40.9385,
+      "lon": 68.7615
+    },
+    {
+      "id": "tm-qibray",
+      "name": "Qibray tumani",
+      "shortName": "Qibray",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 41.3895,
+      "lon": 69.4615
+    },
+    {
+      "id": "tm-quyi-chirchiq",
+      "name": "Quyi Chirchiq tumani",
+      "shortName": "Quyi Chirchiq",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 40.9585,
+      "lon": 69.0145
+    },
+    {
+      "id": "tm-oqqorgon",
+      "name": "Oqqo'rg'on tumani",
+      "shortName": "Oqqo'rg'on",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 40.8815,
+      "lon": 69.0485
+    },
+    {
+      "id": "tm-ohangaron",
+      "name": "Ohangaron tumani",
+      "shortName": "Ohangaron",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 40.9085,
+      "lon": 69.6385
+    },
+    {
+      "id": "tm-orta-chirchiq",
+      "name": "O'rta Chirchiq tumani",
+      "shortName": "O'rta Chirchiq",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 41.0315,
+      "lon": 69.3625
+    },
+    {
+      "id": "tm-parkent",
+      "name": "Parkent tumani",
+      "shortName": "Parkent",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 41.2945,
+      "lon": 69.6765
+    },
+    {
+      "id": "tm-piskent",
+      "name": "Piskent tumani",
+      "shortName": "Piskent",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 40.8965,
+      "lon": 69.3505
+    },
+    {
+      "id": "tm-toshkent-t",
+      "name": "Toshkent tumani",
+      "shortName": "Toshkent tum.",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 41.4025,
+      "lon": 69.1885
+    },
+    {
+      "id": "tm-yangiyol",
+      "name": "Yangiyo'l tumani",
+      "shortName": "Yangiyo'l",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 41.1125,
+      "lon": 69.0475
+    },
+    {
+      "id": "tm-yuqori-chirchiq",
+      "name": "Yuqori Chirchiq tumani",
+      "shortName": "Yuqori Chirchiq",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 41.2245,
+      "lon": 69.5665
+    },
+    {
+      "id": "tm-zangiota",
+      "name": "Zangiota tumani",
+      "shortName": "Zangiota",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 41.2015,
+      "lon": 69.1465
+    },
+    {
+      "id": "tm-chirchiq-sh",
+      "name": "Chirchiq shahri",
+      "shortName": "Chirchiq",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 41.4685,
+      "lon": 69.5825
+    },
+    {
+      "id": "tm-olmaliq-sh",
+      "name": "Olmaliq shahri",
+      "shortName": "Olmaliq",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 40.8445,
+      "lon": 69.5985
+    },
+    {
+      "id": "tm-angren-sh",
+      "name": "Angren shahri",
+      "shortName": "Angren",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 41.0165,
+      "lon": 70.1435
+    },
+    {
+      "id": "tm-nurafshon-sh",
+      "name": "Nurafshon shahri",
+      "shortName": "Nurafshon",
+      "region": "toshkent",
+      "regionLabel": "Toshkent viloyati",
+      "lat": 41.0355,
+      "lon": 69.3425
+    },
+    {
+      "id": "tm-fargona-sh",
+      "name": "Farg'ona shahri",
+      "shortName": "Farg'ona sh.",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.3865,
+      "lon": 71.7865
+    },
+    {
+      "id": "tm-qoqon-sh",
+      "name": "Qo'qon shahri",
+      "shortName": "Qo'qon",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.5285,
+      "lon": 70.9425
+    },
+    {
+      "id": "tm-margilon-sh",
+      "name": "Marg'ilon shahri",
+      "shortName": "Marg'ilon",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.4715,
+      "lon": 71.7245
+    },
+    {
+      "id": "tm-quvasoy-sh",
+      "name": "Quvasoy shahri",
+      "shortName": "Quvasoy",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.2995,
+      "lon": 71.9795
+    },
+    {
+      "id": "tm-bagdod",
+      "name": "Bag'dod tumani",
+      "shortName": "Bag'dod",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.4645,
+      "lon": 71.2115
+    },
+    {
+      "id": "tm-beshariq",
+      "name": "Beshariq tumani",
+      "shortName": "Beshariq",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.4355,
+      "lon": 70.6105
+    },
+    {
+      "id": "tm-buvayda",
+      "name": "Buvayda tumani",
+      "shortName": "Buvayda",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.5815,
+      "lon": 71.1325
+    },
+    {
+      "id": "tm-dangara",
+      "name": "Dang'ara tumani",
+      "shortName": "Dang'ara",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.5825,
+      "lon": 70.9095
+    },
+    {
+      "id": "tm-fargona-t",
+      "name": "Farg'ona tumani",
+      "shortName": "Farg'ona tum.",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.2735,
+      "lon": 71.7665
+    },
+    {
+      "id": "tm-furqat",
+      "name": "Furqat tumani",
+      "shortName": "Furqat",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.4495,
+      "lon": 70.8225
+    },
+    {
+      "id": "tm-qoshtepa",
+      "name": "Qo'shtepa tumani",
+      "shortName": "Qo'shtepa",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.5385,
+      "lon": 71.5925
+    },
+    {
+      "id": "tm-quva",
+      "name": "Quva tumani",
+      "shortName": "Quva",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.5225,
+      "lon": 72.0725
+    },
+    {
+      "id": "tm-rishton",
+      "name": "Rishton tumani",
+      "shortName": "Rishton",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.3565,
+      "lon": 71.2845
+    },
+    {
+      "id": "tm-sox",
+      "name": "So'x tumani",
+      "shortName": "So'x",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 39.9615,
+      "lon": 71.1265
+    },
+    {
+      "id": "tm-toshloq",
+      "name": "Toshloq tumani",
+      "shortName": "Toshloq",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.4835,
+      "lon": 71.8835
+    },
+    {
+      "id": "tm-oltiariq",
+      "name": "Oltiariq tumani",
+      "shortName": "Oltiariq",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.3915,
+      "lon": 71.4725
+    },
+    {
+      "id": "tm-uchkoprik",
+      "name": "Uchko'prik tumani",
+      "shortName": "Uchko'prik",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.5415,
+      "lon": 71.0595
+    },
+    {
+      "id": "tm-ozbekiston",
+      "name": "O'zbekiston tumani",
+      "shortName": "O'zbekiston",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.4085,
+      "lon": 70.9165
+    },
+    {
+      "id": "tm-yozyovon",
+      "name": "Yozyovon tumani",
+      "shortName": "Yozyovon",
+      "region": "fargona",
+      "regionLabel": "Farg'ona viloyati",
+      "lat": 40.6615,
+      "lon": 71.7445
+    },
+    {
+      "id": "tm-namangan-sh",
+      "name": "Namangan shahri",
+      "shortName": "Namangan sh.",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 41.0015,
+      "lon": 71.6725
+    },
+    {
+      "id": "tm-chortoq",
+      "name": "Chortoq tumani",
+      "shortName": "Chortoq",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 41.0685,
+      "lon": 71.8215
+    },
+    {
+      "id": "tm-chust",
+      "name": "Chust tumani",
+      "shortName": "Chust",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 41.0015,
+      "lon": 71.2365
+    },
+    {
+      "id": "tm-kosonsoy",
+      "name": "Kosonsoy tumani",
+      "shortName": "Kosonsoy",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 41.2535,
+      "lon": 71.5475
+    },
+    {
+      "id": "tm-mingbuloq",
+      "name": "Mingbuloq tumani",
+      "shortName": "Mingbuloq",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 40.7615,
+      "lon": 71.4845
+    },
+    {
+      "id": "tm-namangan-t",
+      "name": "Namangan tumani",
+      "shortName": "Namangan tum.",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 40.9615,
+      "lon": 71.5645
+    },
+    {
+      "id": "tm-norin",
+      "name": "Norin tumani",
+      "shortName": "Norin",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 40.9415,
+      "lon": 72.0085
+    },
+    {
+      "id": "tm-pop",
+      "name": "Pop tumani",
+      "shortName": "Pop",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 40.8735,
+      "lon": 71.1085
+    },
+    {
+      "id": "tm-toraqorgon",
+      "name": "To'raqo'rg'on tumani",
+      "shortName": "To'raqo'rg'on",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 41.0005,
+      "lon": 71.5125
+    },
+    {
+      "id": "tm-uchqorgon",
+      "name": "Uchqo'rg'on tumani",
+      "shortName": "Uchqo'rg'on",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 41.1135,
+      "lon": 72.0795
+    },
+    {
+      "id": "tm-uychi",
+      "name": "Uychi tumani",
+      "shortName": "Uychi",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 41.0285,
+      "lon": 71.9185
+    },
+    {
+      "id": "tm-yangiqorgon",
+      "name": "Yangiqo'rg'on tumani",
+      "shortName": "Yangiqo'rg'on",
+      "region": "namangan",
+      "regionLabel": "Namangan viloyati",
+      "lat": 41.1965,
+      "lon": 71.7245
+    },
+    {
+      "id": "tm-samarqand-sh",
+      "name": "Samarqand shahri",
+      "shortName": "Samarqand sh.",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.6545,
+      "lon": 66.9595
+    },
+    {
+      "id": "tm-kattaqorgon-sh",
+      "name": "Kattaqo'rg'on shahri",
+      "shortName": "Kattaqo'rg'on sh.",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.8985,
+      "lon": 66.2565
+    },
+    {
+      "id": "tm-bulungur",
+      "name": "Bulung'ur tumani",
+      "shortName": "Bulung'ur",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.7645,
+      "lon": 67.2715
+    },
+    {
+      "id": "tm-ishtixon",
+      "name": "Ishtixon tumani",
+      "shortName": "Ishtixon",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.9665,
+      "lon": 66.4865
+    },
+    {
+      "id": "tm-jomboy",
+      "name": "Jomboy tumani",
+      "shortName": "Jomboy",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.6985,
+      "lon": 67.0935
+    },
+    {
+      "id": "tm-kattaqorgon-t",
+      "name": "Kattaqo'rg'on tumani",
+      "shortName": "Kattaqo'rg'on tum.",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.8545,
+      "lon": 66.3315
+    },
+    {
+      "id": "tm-narpay",
+      "name": "Narpay tumani",
+      "shortName": "Narpay",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.9265,
+      "lon": 65.9515
+    },
+    {
+      "id": "tm-nurobod",
+      "name": "Nurobod tumani",
+      "shortName": "Nurobod",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.6095,
+      "lon": 66.2865
+    },
+    {
+      "id": "tm-oqdaryo",
+      "name": "Oqdaryo tumani",
+      "shortName": "Oqdaryo",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.8585,
+      "lon": 66.7125
+    },
+    {
+      "id": "tm-pastdargom",
+      "name": "Pastdarg'om tumani",
+      "shortName": "Pastdarg'om",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.7115,
+      "lon": 66.6515
+    },
+    {
+      "id": "tm-payariq",
+      "name": "Payariq tumani",
+      "shortName": "Payariq",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.9885,
+      "lon": 66.8465
+    },
+    {
+      "id": "tm-paxtachi",
+      "name": "Paxtachi tumani",
+      "shortName": "Paxtachi",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.9845,
+      "lon": 65.7145
+    },
+    {
+      "id": "tm-qoshrabot",
+      "name": "Qo'shrabot tumani",
+      "shortName": "Qo'shrabot",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 40.2585,
+      "lon": 66.6785
+    },
+    {
+      "id": "tm-samarqand-t",
+      "name": "Samarqand tumani",
+      "shortName": "Samarqand tum.",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.6025,
+      "lon": 66.9885
+    },
+    {
+      "id": "tm-toyloq",
+      "name": "Toyloq tumani",
+      "shortName": "Toyloq",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.6015,
+      "lon": 67.1225
+    },
+    {
+      "id": "tm-urgut",
+      "name": "Urgut tumani",
+      "shortName": "Urgut",
+      "region": "samarqand",
+      "regionLabel": "Samarqand viloyati",
+      "lat": 39.4025,
+      "lon": 67.2435
+    },
+    {
+      "id": "tm-buxoro-sh",
+      "name": "Buxoro shahri",
+      "shortName": "Buxoro sh.",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 39.7745,
+      "lon": 64.4285
+    },
+    {
+      "id": "tm-kogon-sh",
+      "name": "Kogon shahri",
+      "shortName": "Kogon sh.",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 39.7225,
+      "lon": 64.5515
+    },
+    {
+      "id": "tm-olot",
+      "name": "Olot tumani",
+      "shortName": "Olot",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 39.4155,
+      "lon": 63.8035
+    },
+    {
+      "id": "tm-buxoro-t",
+      "name": "Buxoro tumani",
+      "shortName": "Buxoro tum.",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 39.8445,
+      "lon": 64.4785
+    },
+    {
+      "id": "tm-gijduvon",
+      "name": "G'ijduvon tumani",
+      "shortName": "G'ijduvon",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 40.1005,
+      "lon": 64.6765
+    },
+    {
+      "id": "tm-jondor",
+      "name": "Jondor tumani",
+      "shortName": "Jondor",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 39.7445,
+      "lon": 64.1845
+    },
+    {
+      "id": "tm-kogon-t",
+      "name": "Kogon tumani",
+      "shortName": "Kogon tum.",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 39.7115,
+      "lon": 64.6215
+    },
+    {
+      "id": "tm-peshku",
+      "name": "Peshku tumani",
+      "shortName": "Peshku",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 40.0445,
+      "lon": 64.3985
+    },
+    {
+      "id": "tm-qorakol",
+      "name": "Qorako'l tumani",
+      "shortName": "Qorako'l",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 39.4985,
+      "lon": 63.8545
+    },
+    {
+      "id": "tm-qorovulbozor",
+      "name": "Qorovulbozor tumani",
+      "shortName": "Qorovulbozor",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 39.5015,
+      "lon": 64.7945
+    },
+    {
+      "id": "tm-romitan",
+      "name": "Romitan tumani",
+      "shortName": "Romitan",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 39.9325,
+      "lon": 64.3795
+    },
+    {
+      "id": "tm-shofirkon",
+      "name": "Shofirkon tumani",
+      "shortName": "Shofirkon",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 40.1215,
+      "lon": 64.5045
+    },
+    {
+      "id": "tm-vobkent",
+      "name": "Vobkent tumani",
+      "shortName": "Vobkent",
+      "region": "buxoro",
+      "regionLabel": "Buxoro viloyati",
+      "lat": 40.0295,
+      "lon": 64.5145
+    },
+    {
+      "id": "tm-qarshi-sh",
+      "name": "Qarshi shahri",
+      "shortName": "Qarshi sh.",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 38.8605,
+      "lon": 65.7925
+    },
+    {
+      "id": "tm-shahrisabz-sh",
+      "name": "Shahrisabz shahri",
+      "shortName": "Shahrisabz sh.",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 39.0575,
+      "lon": 66.8345
+    },
+    {
+      "id": "tm-chiroqchi",
+      "name": "Chiroqchi tumani",
+      "shortName": "Chiroqchi",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 39.0335,
+      "lon": 66.5715
+    },
+    {
+      "id": "tm-dehqonobod",
+      "name": "Dehqonobod tumani",
+      "shortName": "Dehqonobod",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 38.3525,
+      "lon": 66.4845
+    },
+    {
+      "id": "tm-guzor",
+      "name": "G'uzor tumani",
+      "shortName": "G'uzor",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 38.6205,
+      "lon": 66.2485
+    },
+    {
+      "id": "tm-kasbi",
+      "name": "Kasbi tumani",
+      "shortName": "Kasbi",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 38.9485,
+      "lon": 65.4145
+    },
+    {
+      "id": "tm-kitob",
+      "name": "Kitob tumani",
+      "shortName": "Kitob",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 39.1185,
+      "lon": 66.8815
+    },
+    {
+      "id": "tm-koson",
+      "name": "Koson tumani",
+      "shortName": "Koson",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 39.0375,
+      "lon": 65.5865
+    },
+    {
+      "id": "tm-kokdala",
+      "name": "Ko'kdala tumani",
+      "shortName": "Ko'kdala",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 39.1885,
+      "lon": 66.1615
+    },
+    {
+      "id": "tm-mirishkor",
+      "name": "Mirishkor tumani",
+      "shortName": "Mirishkor",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 38.8645,
+      "lon": 65.0685
+    },
+    {
+      "id": "tm-muborak",
+      "name": "Muborak tumani",
+      "shortName": "Muborak",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 39.2555,
+      "lon": 65.1545
+    },
+    {
+      "id": "tm-nishon",
+      "name": "Nishon tumani",
+      "shortName": "Nishon",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 38.6985,
+      "lon": 65.6745
+    },
+    {
+      "id": "tm-qamashi",
+      "name": "Qamashi tumani",
+      "shortName": "Qamashi",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 38.8215,
+      "lon": 66.4645
+    },
+    {
+      "id": "tm-qarshi-t",
+      "name": "Qarshi tumani",
+      "shortName": "Qarshi tum.",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 38.9125,
+      "lon": 65.6815
+    },
+    {
+      "id": "tm-shahrisabz-t",
+      "name": "Shahrisabz tumani",
+      "shortName": "Shahrisabz tum.",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 39.0245,
+      "lon": 66.8925
+    },
+    {
+      "id": "tm-yakkabog",
+      "name": "Yakkabog' tumani",
+      "shortName": "Yakkabog'",
+      "region": "qashqadaryo",
+      "regionLabel": "Qashqadaryo viloyati",
+      "lat": 38.9765,
+      "lon": 66.6845
+    },
+    {
+      "id": "tm-termiz-sh",
+      "name": "Termiz shahri",
+      "shortName": "Termiz sh.",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 37.2245,
+      "lon": 67.2785
+    },
+    {
+      "id": "tm-angor",
+      "name": "Angor tumani",
+      "shortName": "Angor",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 37.4565,
+      "lon": 67.1525
+    },
+    {
+      "id": "tm-bandixon",
+      "name": "Bandixon tumani",
+      "shortName": "Bandixon",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 37.8685,
+      "lon": 67.3585
+    },
+    {
+      "id": "tm-boysun",
+      "name": "Boysun tumani",
+      "shortName": "Boysun",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 38.2085,
+      "lon": 67.2045
+    },
+    {
+      "id": "tm-denov",
+      "name": "Denov tumani",
+      "shortName": "Denov",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 38.2685,
+      "lon": 67.8985
+    },
+    {
+      "id": "tm-jarqorgon",
+      "name": "Jarqo'rg'on tumani",
+      "shortName": "Jarqo'rg'on",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 37.5085,
+      "lon": 67.4185
+    },
+    {
+      "id": "tm-muzrabot",
+      "name": "Muzrabot tumani",
+      "shortName": "Muzrabot",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 37.4585,
+      "lon": 66.8545
+    },
+    {
+      "id": "tm-oltinsoy",
+      "name": "Oltinsoy tumani",
+      "shortName": "Oltinsoy",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 38.1885,
+      "lon": 67.7485
+    },
+    {
+      "id": "tm-qiziriq",
+      "name": "Qiziriq tumani",
+      "shortName": "Qiziriq",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 37.6185,
+      "lon": 67.1845
+    },
+    {
+      "id": "tm-qumqorgon",
+      "name": "Qumqo'rg'on tumani",
+      "shortName": "Qumqo'rg'on",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 37.8285,
+      "lon": 67.5745
+    },
+    {
+      "id": "tm-sariosiyo",
+      "name": "Sariosiyo tumani",
+      "shortName": "Sariosiyo",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 38.4105,
+      "lon": 67.9515
+    },
+    {
+      "id": "tm-sherobod",
+      "name": "Sherobod tumani",
+      "shortName": "Sherobod",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 37.6745,
+      "lon": 67.0185
+    },
+    {
+      "id": "tm-shorchi",
+      "name": "Sho'rchi tumani",
+      "shortName": "Sho'rchi",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 37.9985,
+      "lon": 67.7885
+    },
+    {
+      "id": "tm-termiz-t",
+      "name": "Termiz tumani",
+      "shortName": "Termiz tum.",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 37.2745,
+      "lon": 67.2345
+    },
+    {
+      "id": "tm-uzun",
+      "name": "Uzun tumani",
+      "shortName": "Uzun",
+      "region": "surxondaryo",
+      "regionLabel": "Surxondaryo viloyati",
+      "lat": 38.3485,
+      "lon": 68.0215
+    },
+    {
+      "id": "tm-urganch-sh",
+      "name": "Urganch shahri",
+      "shortName": "Urganch sh.",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.5535,
+      "lon": 60.6315
+    },
+    {
+      "id": "tm-xiva-sh",
+      "name": "Xiva shahri",
+      "shortName": "Xiva sh.",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.3785,
+      "lon": 60.3615
+    },
+    {
+      "id": "tm-bogot",
+      "name": "Bog'ot tumani",
+      "shortName": "Bog'ot",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.3585,
+      "lon": 60.8185
+    },
+    {
+      "id": "tm-gurlan",
+      "name": "Gurlan tumani",
+      "shortName": "Gurlan",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.8445,
+      "lon": 60.3915
+    },
+    {
+      "id": "tm-hazorasp",
+      "name": "Hazorasp tumani",
+      "shortName": "Hazorasp",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.3185,
+      "lon": 61.0745
+    },
+    {
+      "id": "tm-qoshkopir",
+      "name": "Qo'shko'pir tumani",
+      "shortName": "Qo'shko'pir",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.5345,
+      "lon": 60.3485
+    },
+    {
+      "id": "tm-shovot",
+      "name": "Shovot tumani",
+      "shortName": "Shovot",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.6545,
+      "lon": 60.2985
+    },
+    {
+      "id": "tm-tuproqqala",
+      "name": "Tuproqqal'a tumani",
+      "shortName": "Tuproqqal'a",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.2145,
+      "lon": 61.3485
+    },
+    {
+      "id": "tm-urganch-t",
+      "name": "Urganch tumani",
+      "shortName": "Urganch tum.",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.5845,
+      "lon": 60.5685
+    },
+    {
+      "id": "tm-xiva-t",
+      "name": "Xiva tumani",
+      "shortName": "Xiva tum.",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.4045,
+      "lon": 60.4185
+    },
+    {
+      "id": "tm-xonqa",
+      "name": "Xonqa tumani",
+      "shortName": "Xonqa",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.4645,
+      "lon": 60.7785
+    },
+    {
+      "id": "tm-yangiariq",
+      "name": "Yangiariq tumani",
+      "shortName": "Yangiariq",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.3645,
+      "lon": 60.6185
+    },
+    {
+      "id": "tm-yangibozor",
+      "name": "Yangibozor tumani",
+      "shortName": "Yangibozor",
+      "region": "xorazm",
+      "regionLabel": "Xorazm viloyati",
+      "lat": 41.7045,
+      "lon": 60.5485
+    },
+    {
+      "id": "tm-nukus-sh",
+      "name": "Nukus shahri",
+      "shortName": "Nukus sh.",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 42.4605,
+      "lon": 59.6105
+    },
+    {
+      "id": "tm-amudaryo",
+      "name": "Amudaryo tumani",
+      "shortName": "Amudaryo",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 42.1185,
+      "lon": 60.0545
+    },
+    {
+      "id": "tm-beruniy",
+      "name": "Beruniy tumani",
+      "shortName": "Beruniy",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 41.6915,
+      "lon": 60.7525
+    },
+    {
+      "id": "tm-bozatov",
+      "name": "Bo'zatov tumani",
+      "shortName": "Bo'zatov",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 42.8485,
+      "lon": 59.3545
+    },
+    {
+      "id": "tm-ellikqala",
+      "name": "Ellikqal'a tumani",
+      "shortName": "Ellikqal'a",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 41.8185,
+      "lon": 60.9845
+    },
+    {
+      "id": "tm-kegeyli",
+      "name": "Kegeyli tumani",
+      "shortName": "Kegeyli",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 42.7765,
+      "lon": 59.6085
+    },
+    {
+      "id": "tm-moynoq",
+      "name": "Mo'ynoq tumani",
+      "shortName": "Mo'ynoq",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 43.7685,
+      "lon": 59.0215
+    },
+    {
+      "id": "tm-nukus-t",
+      "name": "Nukus tumani",
+      "shortName": "Nukus tum.",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 42.5485,
+      "lon": 59.6885
+    },
+    {
+      "id": "tm-qanlikol",
+      "name": "Qanliko'l tumani",
+      "shortName": "Qanliko'l",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 42.8365,
+      "lon": 59.0015
+    },
+    {
+      "id": "tm-qongirot",
+      "name": "Qo'ng'irot tumani",
+      "shortName": "Qo'ng'irot",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 43.0425,
+      "lon": 58.8505
+    },
+    {
+      "id": "tm-qoraozak",
+      "name": "Qorao'zak tumani",
+      "shortName": "Qorao'zak",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 43.0285,
+      "lon": 60.0185
+    },
+    {
+      "id": "tm-shumanay",
+      "name": "Shumanay tumani",
+      "shortName": "Shumanay",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 42.6345,
+      "lon": 58.9285
+    },
+    {
+      "id": "tm-taxtakopir",
+      "name": "Taxtako'pir tumani",
+      "shortName": "Taxtako'pir",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 43.0215,
+      "lon": 60.2845
+    },
+    {
+      "id": "tm-taxiatosh",
+      "name": "Taxiatosh tumani",
+      "shortName": "Taxiatosh",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 42.3285,
+      "lon": 59.5445
+    },
+    {
+      "id": "tm-tortkol",
+      "name": "To'rtko'l tumani",
+      "shortName": "To'rtko'l",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 41.5545,
+      "lon": 61.0045
+    },
+    {
+      "id": "tm-xojayli",
+      "name": "Xo'jayli tumani",
+      "shortName": "Xo'jayli",
+      "region": "qoraqalpogiston",
+      "regionLabel": "Qoraqalpog'iston",
+      "lat": 42.4005,
+      "lon": 59.4505
+    },
+    {
+      "id": "tm-jizzax-sh",
+      "name": "Jizzax shahri",
+      "shortName": "Jizzax sh.",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 40.1155,
+      "lon": 67.8425
+    },
+    {
+      "id": "tm-arnasoy",
+      "name": "Arnasoy tumani",
+      "shortName": "Arnasoy",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 40.4885,
+      "lon": 67.9215
+    },
+    {
+      "id": "tm-baxmal",
+      "name": "Baxmal tumani",
+      "shortName": "Baxmal",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 39.7145,
+      "lon": 67.9885
+    },
+    {
+      "id": "tm-dostlik",
+      "name": "Do'stlik tumani",
+      "shortName": "Do'stlik",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 40.5245,
+      "lon": 68.0285
+    },
+    {
+      "id": "tm-forish",
+      "name": "Forish tumani",
+      "shortName": "Forish",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 40.5585,
+      "lon": 67.1585
+    },
+    {
+      "id": "tm-gallaorol",
+      "name": "G'allaorol tumani",
+      "shortName": "G'allaorol",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 40.0285,
+      "lon": 67.5985
+    },
+    {
+      "id": "tm-mirzachol",
+      "name": "Mirzacho'l tumani",
+      "shortName": "Mirzacho'l",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 40.6685,
+      "lon": 68.0545
+    },
+    {
+      "id": "tm-paxtakor",
+      "name": "Paxtakor tumani",
+      "shortName": "Paxtakor",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 40.3145,
+      "lon": 67.9545
+    },
+    {
+      "id": "tm-sharof-rashidov",
+      "name": "Sharof Rashidov tumani",
+      "shortName": "Sh. Rashidov",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 40.1585,
+      "lon": 67.8845
+    },
+    {
+      "id": "tm-yangiobod",
+      "name": "Yangiobod tumani",
+      "shortName": "Yangiobod",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 40.0485,
+      "lon": 68.7685
+    },
+    {
+      "id": "tm-zafarobod",
+      "name": "Zafarobod tumani",
+      "shortName": "Zafarobod",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 40.3885,
+      "lon": 67.8345
+    },
+    {
+      "id": "tm-zarbdor",
+      "name": "Zarbdor tumani",
+      "shortName": "Zarbdor",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 40.0885,
+      "lon": 68.1645
+    },
+    {
+      "id": "tm-zomin",
+      "name": "Zomin tumani",
+      "shortName": "Zomin",
+      "region": "jizzax",
+      "regionLabel": "Jizzax viloyati",
+      "lat": 39.9615,
+      "lon": 68.3955
+    },
+    {
+      "id": "tm-navoiy-sh",
+      "name": "Navoiy shahri",
+      "shortName": "Navoiy sh.",
+      "region": "navoiy",
+      "regionLabel": "Navoiy viloyati",
+      "lat": 40.0845,
+      "lon": 65.3795
+    },
+    {
+      "id": "tm-zarafshon-sh",
+      "name": "Zarafshon shahri",
+      "shortName": "Zarafshon",
+      "region": "navoiy",
+      "regionLabel": "Navoiy viloyati",
+      "lat": 41.5765,
+      "lon": 64.2015
+    },
+    {
+      "id": "tm-karmana",
+      "name": "Karmana tumani",
+      "shortName": "Karmana",
+      "region": "navoiy",
+      "regionLabel": "Navoiy viloyati",
+      "lat": 40.1325,
+      "lon": 65.3585
+    },
+    {
+      "id": "tm-konimex",
+      "name": "Konimex tumani",
+      "shortName": "Konimex",
+      "region": "navoiy",
+      "regionLabel": "Navoiy viloyati",
+      "lat": 40.2845,
+      "lon": 65.1645
+    },
+    {
+      "id": "tm-navbahor",
+      "name": "Navbahor tumani",
+      "shortName": "Navbahor",
+      "region": "navoiy",
+      "regionLabel": "Navoiy viloyati",
+      "lat": 40.1945,
+      "lon": 65.3445
+    },
+    {
+      "id": "tm-nurota",
+      "name": "Nurota tumani",
+      "shortName": "Nurota",
+      "region": "navoiy",
+      "regionLabel": "Navoiy viloyati",
+      "lat": 40.5615,
+      "lon": 65.6885
+    },
+    {
+      "id": "tm-qiziltepa",
+      "name": "Qiziltepa tumani",
+      "shortName": "Qiziltepa",
+      "region": "navoiy",
+      "regionLabel": "Navoiy viloyati",
+      "lat": 40.0325,
+      "lon": 64.8485
+    },
+    {
+      "id": "tm-tomdi",
+      "name": "Tomdi tumani",
+      "shortName": "Tomdi",
+      "region": "navoiy",
+      "regionLabel": "Navoiy viloyati",
+      "lat": 41.7445,
+      "lon": 64.6245
+    },
+    {
+      "id": "tm-uchquduq",
+      "name": "Uchquduq tumani",
+      "shortName": "Uchquduq",
+      "region": "navoiy",
+      "regionLabel": "Navoiy viloyati",
+      "lat": 42.1565,
+      "lon": 63.5565
+    },
+    {
+      "id": "tm-xatirchi",
+      "name": "Xatirchi tumani",
+      "shortName": "Xatirchi",
+      "region": "navoiy",
+      "regionLabel": "Navoiy viloyati",
+      "lat": 40.0345,
+      "lon": 65.9685
+    },
+    {
+      "id": "tm-guliston-sh",
+      "name": "Guliston shahri",
+      "shortName": "Guliston sh.",
+      "region": "sirdaryo",
+      "regionLabel": "Sirdaryo viloyati",
+      "lat": 40.4915,
+      "lon": 68.7815
+    },
+    {
+      "id": "tm-yangiyer-sh",
+      "name": "Yangiyer shahri",
+      "shortName": "Yangiyer",
+      "region": "sirdaryo",
+      "regionLabel": "Sirdaryo viloyati",
+      "lat": 40.2765,
+      "lon": 68.8225
+    },
+    {
+      "id": "tm-shirin-sh",
+      "name": "Shirin shahri",
+      "shortName": "Shirin",
+      "region": "sirdaryo",
+      "regionLabel": "Sirdaryo viloyati",
+      "lat": 40.2245,
+      "lon": 69.0985
+    },
+    {
+      "id": "tm-boyovut",
+      "name": "Boyovut tumani",
+      "shortName": "Boyovut",
+      "region": "sirdaryo",
+      "regionLabel": "Sirdaryo viloyati",
+      "lat": 40.3245,
+      "lon": 68.9345
+    },
+    {
+      "id": "tm-guliston-t",
+      "name": "Guliston tumani",
+      "shortName": "Guliston tum.",
+      "region": "sirdaryo",
+      "regionLabel": "Sirdaryo viloyati",
+      "lat": 40.5485,
+      "lon": 68.7185
+    },
+    {
+      "id": "tm-mirzaobod",
+      "name": "Mirzaobod tumani",
+      "shortName": "Mirzaobod",
+      "region": "sirdaryo",
+      "regionLabel": "Sirdaryo viloyati",
+      "lat": 40.5145,
+      "lon": 68.5845
+    },
+    {
+      "id": "tm-oqoltin",
+      "name": "Oqoltin tumani",
+      "shortName": "Oqoltin",
+      "region": "sirdaryo",
+      "regionLabel": "Sirdaryo viloyati",
+      "lat": 40.5645,
+      "lon": 68.3845
+    },
+    {
+      "id": "tm-sardoba",
+      "name": "Sardoba tumani",
+      "shortName": "Sardoba",
+      "region": "sirdaryo",
+      "regionLabel": "Sirdaryo viloyati",
+      "lat": 40.3785,
+      "lon": 68.3945
+    },
+    {
+      "id": "tm-sayxunobod",
+      "name": "Sayxunobod tumani",
+      "shortName": "Sayxunobod",
+      "region": "sirdaryo",
+      "regionLabel": "Sirdaryo viloyati",
+      "lat": 40.6685,
+      "lon": 68.8445
+    },
+    {
+      "id": "tm-sirdaryo-t",
+      "name": "Sirdaryo tumani",
+      "shortName": "Sirdaryo tum.",
+      "region": "sirdaryo",
+      "regionLabel": "Sirdaryo viloyati",
+      "lat": 40.8445,
+      "lon": 68.6645
+    },
+    {
+      "id": "tm-xovos",
+      "name": "Xovos tumani",
+      "shortName": "Xovos",
+      "region": "sirdaryo",
+      "regionLabel": "Sirdaryo viloyati",
+      "lat": 40.1945,
+      "lon": 68.8045
+    }
+  ]
+}
